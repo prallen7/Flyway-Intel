@@ -1,0 +1,1 @@
+Upload all files in this folder to the root of a GitHub repository. Enable Pages from main / root. Open the published HTTPS URL in Safari and use Share > Add to Home Screen. Live data requires internet. Journal is browser-local; export CSV regularly. Do not upload private hunt logs to a public repository.
