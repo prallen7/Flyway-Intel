@@ -8,6 +8,7 @@ try{
  active=state.active||null;
 }catch{}
 function sync(){
+ if(typeof paintWind==="function")paintWind();
  const list=$('saved');
  list.replaceChildren(new Option('Choose a saved spot',''));
  spots.forEach((s,i)=>list.add(new Option(s.name,i)));
@@ -45,7 +46,7 @@ function pin(point,name='Dropped pin'){
 }
 $('mapbtn').onclick=()=>{
  const panel=$('panel'); panel.hidden=!panel.hidden;
- $('mapbtn').textContent=panel.hidden?'Satellite map':'Close map';
+ $('mapbtn').textContent=panel.hidden?'Drop a pin':'Close map';
  if(panel.hidden)return;
  if(!map){
  map=L.map('sat',{maxZoom:19,minZoom:3}).setView([34.7,-86.6],9);
